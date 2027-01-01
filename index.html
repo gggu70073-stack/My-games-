@@ -1,0 +1,22 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ألعابي</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,sans-serif;background:linear-gradient(#2a1330,#140c16);color:#ffefd0;min-height:100vh;padding:24px 16px}
+h1{text-align:center;color:#ffb23e;font-size:2.4rem;margin:16px 0 28px}
+main{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));max-width:900px;margin:auto}
+a{display:block;text-decoration:none;color:inherit;background:#ffffff10;border:1px solid #ffffff22;border-radius:20px;padding:24px;text-align:center}
+a:active{transform:scale(.97)}b{display:block;font-size:1.3rem;margin:8px 0 14px}i{font-style:normal;font-size:3rem}
+span{display:inline-block;background:#ffb23e;color:#201018;font-weight:800;padding:10px 36px;border-radius:99px}
+</style></head><body><h1>🎮 ألعابي</h1><main id="g"></main>
+<script>
+// عدّل الاسم والأيقونة من هون
+const GAMES=[
+['لعبة الطعوس','🏜️','https://gggu70073-stack.github.io/-/'],
+['SOVEN CRASH','🥫','https://gggu70073-stack.github.io/Soven-Crash-/'],
+['ازرع حديقتك','🌱','https://gggu70073-stack.github.io/grow-a-garden-/'],
+['من سيربح الشلن','💰','https://gggu70073-stack.github.io/sfff/'],
+['لبت لبت','🎮','https://gggu70073-stack.github.io/ronaldo-run/'],
+['لعبة معتز','⭐','https://gggu70073-stack.github.io/motaz-game/'],
+['تحدي الفريقين','🏆','https://gggu70073-stack.github.io/Question-Challenge/']];
+for(const[n,icon,url]of GAMES){const a=document.createElement('a');a.href=url;a.innerHTML=`<i>${icon}</i><b>${n}</b><span>العب</span>`;g.append(a)}
+</script></body></html>
